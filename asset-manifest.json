@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/happy-family/static/css/main.e6c13ad2.css",
+    "main.js": "/happy-family/static/js/main.37ec7e3d.js",
+    "static/js/453.68344b52.chunk.js": "/happy-family/static/js/453.68344b52.chunk.js",
+    "index.html": "/happy-family/index.html",
+    "main.e6c13ad2.css.map": "/happy-family/static/css/main.e6c13ad2.css.map",
+    "main.37ec7e3d.js.map": "/happy-family/static/js/main.37ec7e3d.js.map",
+    "453.68344b52.chunk.js.map": "/happy-family/static/js/453.68344b52.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.37ec7e3d.js"
+  ]
+}
